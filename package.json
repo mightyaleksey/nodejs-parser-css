@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "@eslint/config-helpers": "0.5.2",
+    "linter-config": "github:mightyaleksey/linter-config"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  }
+}
